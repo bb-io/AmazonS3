@@ -126,7 +126,7 @@ public class AmazonInvocable : BaseInvocable
         }
         catch (Exception ex) when (ex is not OutOfMemoryException)
         {
-            throw new PluginApplicationException(BuildErrorMessage(ex), ex);
+            throw new PluginApplicationException(BuildErrorMessage(ex));
         }
     }
 
@@ -138,7 +138,7 @@ public class AmazonInvocable : BaseInvocable
         }
         catch (Exception ex) when (ex is not OutOfMemoryException)
         {
-            throw new PluginApplicationException(BuildErrorMessage(ex), ex);
+            throw new PluginApplicationException(BuildErrorMessage(ex));
         }
     }
     
